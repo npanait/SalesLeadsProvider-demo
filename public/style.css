@@ -1,0 +1,7 @@
+body { display: flex; margin: 0; font-family: sans-serif; height: 100vh; }
+#sidebar { width: 40%; padding: 1rem; overflow-y: auto; background: #f4f4f4; }
+#map { flex: 1; height: 100%; }
+table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+th, td { padding: 6px; border-bottom: 1px solid #ddd; }
+tr:hover { background-color: #e0e0e0; cursor: pointer; }
+select, button { width: 100%; padding: 6px; margin-top: 0.5rem; }

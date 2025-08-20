@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <title>Proprietăți & Hartă</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+  <div id="sidebar">
+    <h2>📋 Lista Proprietăți</h2>
+    <select id="filtruOras"><option value="">Toate orașele</option></select>
+    <table id="tabel">
+      <thead>
+        <tr>
+          <th>Oraș</th><th>Stradă</th><th>Nr.</th><th>Descriere</th><th>Data</th><th>Solicitant</th><th>Etichete</th><th>+</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <div id="map"></div>
+  <div id="eticheteModal" style="display:none;"></div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/table.js"></script>
+  <script src="js/filter.js"></script>
+  <script src="js/labels.js"></script>
+</body>
+</html>
